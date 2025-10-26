@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hasil Worksheet</title>
+</head>
+<body>
+    <h1>Hasil Pengerjaan</h1>
+    <p>Anda menjawab benar **{{ score }}** dari total **{{ total }}** soal.</p>
+    <h2>Skor Akhir: {{ "%.2f"|format(percentage) }}%</h2>
+    <p>Terima kasih telah mengerjakan.</p>
+    <a href="{{ url_for('worksheet') }}">Kerjakan lagi</a>
+</body>
+</html>

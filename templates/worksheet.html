@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Barisan Aritmatika - Worksheet Sederhana</title>
+</head>
+<body>
+    <h1>Worksheet Python Sederhana</h1>
+    <form method="POST">
+        {% for id, data in questions.items() %}
+            <div style="margin-bottom: 20px; border: 1px solid #ccc; padding: 10px;">
+                <label for="{{ id }}">{{ loop.index }}. {{ data.prompt }}</label><br>
+                <input type="text" id="{{ id }}" name="{{ id }}" required>
+            </div>
+        {% endfor %}
+        <button type="submit">Selesai & Cek Jawaban</button>
+    </form>
+</body>
+</html>
